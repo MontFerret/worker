@@ -7,9 +7,6 @@
 <!-- 	<a href="https://codecov.io/gh/MontFerret/worker">
 		<img alt="Code coverage" src="https://codecov.io/gh/MontFerret/worker/branch/master/graph/badge.svg" />
 	</a> -->
-	<a href="https://discord.gg/kzet32U">
-		<img alt="Discord Chat" src="https://img.shields.io/discord/501533080880676864.svg">
-	</a>
 	<a href="https://github.com/MontFerret/worker/releases">
 		<img alt="Lab release" src="https://img.shields.io/github/release/MontFerret/worker.svg">
 	</a>
